@@ -1,0 +1,140 @@
+{
+  "communities": {
+    "0": [
+      "action_retriever",
+      "action_retriever_actions_for_state",
+      "config",
+      "create_indices",
+      "create_indices_create_indexes",
+      "graph_summary",
+      "graph_summary_summary",
+      "path_finder",
+      "path_finder_find_path",
+      "test_neo4j"
+    ],
+    "1": [
+      "llm",
+      "llm_ask",
+      "rag",
+      "rag_safe_json",
+      "rag_serialize",
+      "rag_serialize_actions",
+      "rag_serialize_state",
+      "retriever",
+      "retriever_create_query_embedding",
+      "retriever_retrieve"
+    ],
+    "2": [
+      "graph_summarizer",
+      "graph_summarizer_extract_workflows",
+      "graph_summarizer_llm",
+      "graph_summarizer_print_graph_summary",
+      "graph_summarizer_summarize_graph",
+      "graph_summarizer_summarize_states",
+      "graph_summarizer_summarize_workflows"
+    ],
+    "3": [
+      "embed",
+      "embed_build_state_summary",
+      "embed_create_embedding",
+      "embed_embed_states",
+      "embed_extract_texts",
+      "embed_parse_json_field"
+    ],
+    "4": [
+      "ingest",
+      "ingest_ingest",
+      "ingest_ingest_graph",
+      "ingest_ingest_state",
+      "ingest_ingest_transition",
+      "ingest_neo4j_safe"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2,
+    "1": 0.37777777777777777,
+    "2": 0.47619047619047616,
+    "3": 0.6,
+    "4": 0.4666666666666667
+  },
+  "gods": [
+    {
+      "id": "embed_build_state_summary",
+      "label": "build_state_summary()",
+      "degree": 4
+    },
+    {
+      "id": "graph_summarizer_llm",
+      "label": "llm()",
+      "degree": 4
+    },
+    {
+      "id": "rag_serialize_state",
+      "label": "serialize_state()",
+      "degree": 4
+    },
+    {
+      "id": "rag_serialize",
+      "label": "serialize()",
+      "degree": 4
+    },
+    {
+      "id": "retriever_retrieve",
+      "label": "retrieve()",
+      "degree": 4
+    },
+    {
+      "id": "embed_embed_states",
+      "label": "embed_states()",
+      "degree": 3
+    },
+    {
+      "id": "graph_summarizer_summarize_workflows",
+      "label": "summarize_workflows()",
+      "degree": 3
+    },
+    {
+      "id": "ingest_neo4j_safe",
+      "label": "neo4j_safe()",
+      "degree": 3
+    },
+    {
+      "id": "llm_ask",
+      "label": "ask()",
+      "degree": 3
+    },
+    {
+      "id": "embed_parse_json_field",
+      "label": "parse_json_field()",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "ask()",
+      "target": "serialize()",
+      "source_files": [
+        "llm.py",
+        "rag.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "ask()",
+      "target": "retrieve()",
+      "source_files": [
+        "llm.py",
+        "retriever.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

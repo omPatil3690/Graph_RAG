@@ -1,0 +1,2962 @@
+{
+
+"graph": {
+        "id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+        "website_url": "https://qa.redfishapp.com/",
+        "website_name": "qa.redfishapp.com",
+        "version": 1,
+        "entry_node_id": null,
+        "crawl_mode": "dfs",
+        "coverage_score": 0,
+        "total_nodes": 9,
+        "total_edges": 43,
+        "created_at": "2026-06-15T05:27:25.939469",
+        "verified_at": null,
+        "verify_reachability": null,
+        "verify_edge_validity": null,
+        "verify_status": "none"
+    },
+    "nodes": [
+        {
+            "id": "9f0057e953c1e280b1982f33",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "MyLeaveDetail",
+            "compound_name": "LeavesHome&MyLeaveDetail",
+            "page_type": "list",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Clear",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Apply",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Leave Type",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Status",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [
+                {
+                    "form_id": null,
+                    "action": null,
+                    "method": "post",
+                    "fields": [
+                        {
+                            "name": "leave_type",
+                            "field_type": "select",
+                            "label": "Leave Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": [
+                                "Planned Leave",
+                                "Unplanned Leave",
+                                "Sick Leave"
+                            ]
+                        },
+                        {
+                            "name": "from_date",
+                            "field_type": "date",
+                            "label": "From Date",
+                            "required": true,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "from_day_type",
+                            "field_type": "select",
+                            "label": "From Day Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": [
+                                "FULLDAY"
+                            ]
+                        },
+                        {
+                            "name": "to_date",
+                            "field_type": "date",
+                            "label": "To Date",
+                            "required": true,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "to_day_type",
+                            "field_type": "select",
+                            "label": "To Day Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": [
+                                "FULLDAY"
+                            ]
+                        },
+                        {
+                            "name": "leave_reason",
+                            "field_type": "textarea",
+                            "label": "Leave Reason",
+                            "required": false,
+                            "placeholder": "Personal work",
+                            "options": []
+                        }
+                    ],
+                    "submit_label": "View Request"
+                }
+            ],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — MyLeaveDetail",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\6b691bf8232e7d5f.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:34:22.218770"
+        },
+        {
+            "id": "acdecd94a642c220891b1c4d",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "Default",
+            "compound_name": "LeavesHome&Default",
+            "page_type": "list",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Filter",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "New",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "History",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Actions",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "EN-US",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — Default",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\5b90607fc34a3b53.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:28:53.336827"
+        },
+        {
+            "id": "14e66606b07418b5b485e3d9",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "MyLeave",
+            "compound_name": "LeavesHome&MyLeave",
+            "page_type": "list",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Filter",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "+ New",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "History",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Actions",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "EN-US",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — MyLeave",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\758501214385ca74.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:29:09.980440"
+        },
+        {
+            "id": "20acd9d88d1a455d7030cc2a",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "Filter",
+            "compound_name": "LeavesHome&Filter",
+            "page_type": "other",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Clear",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Apply",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "History",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Leave Type",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Status",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [
+                {
+                    "form_id": null,
+                    "action": null,
+                    "method": "post",
+                    "fields": [
+                        {
+                            "name": "leave_type",
+                            "field_type": "select",
+                            "label": "Leave Type",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "from_date",
+                            "field_type": "date",
+                            "label": "From Date",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "to_date",
+                            "field_type": "date",
+                            "label": "To Date",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "status",
+                            "field_type": "select",
+                            "label": "Status",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        }
+                    ],
+                    "submit_label": "Filter"
+                }
+            ],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — Filter",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\1345fe7c529d4cbf.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:31:04.706207"
+        },
+        {
+            "id": "3ee1d921eb7e330ffa5f4d22",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "MyLeaveEdit",
+            "compound_name": "LeavesHome&MyLeaveEdit",
+            "page_type": "modal",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Cancel",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Update",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Clear",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Apply",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Leave Type",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "From Day Type",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "To Day Type",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Status",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [
+                {
+                    "form_id": null,
+                    "action": null,
+                    "method": "post",
+                    "fields": [
+                        {
+                            "name": "leave_type",
+                            "field_type": "select",
+                            "label": "Leave Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": [
+                                "Planned Leave",
+                                "Unplanned Leave",
+                                "Sick Leave"
+                            ]
+                        },
+                        {
+                            "name": "from_date",
+                            "field_type": "date",
+                            "label": "From Date",
+                            "required": true,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "from_day_type",
+                            "field_type": "select",
+                            "label": "From Day Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": [
+                                "FULLDAY",
+                                "FIRST HALF",
+                                "SECOND HALF"
+                            ]
+                        },
+                        {
+                            "name": "to_date",
+                            "field_type": "date",
+                            "label": "To Date",
+                            "required": true,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "to_day_type",
+                            "field_type": "select",
+                            "label": "To Day Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": [
+                                "FULLDAY",
+                                "FIRST HALF",
+                                "SECOND HALF"
+                            ]
+                        },
+                        {
+                            "name": "attachment",
+                            "field_type": "file",
+                            "label": "Attachment",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "leave_reason",
+                            "field_type": "textarea",
+                            "label": "Leave Reason",
+                            "required": false,
+                            "placeholder": "Enter reason here",
+                            "options": []
+                        }
+                    ],
+                    "submit_label": "Edit Leave Request"
+                }
+            ],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — MyLeaveEdit",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\3e34c4fde0c9e840.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:34:55.137606"
+        },
+        {
+            "id": "a57ad06d1c8c540a6a7c53c7",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "Requests",
+            "compound_name": "LeavesHome&Requests",
+            "page_type": "list",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "New",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Filter",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Actions",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "History",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Actions",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "EN-US",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — Requests",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\792273c753124780.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:29:37.386212"
+        },
+        {
+            "id": "cc4bbc46ef233d8a9939177f",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "New",
+            "compound_name": "LeavesHome&New",
+            "page_type": "modal",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Cancel",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Submit",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Filter",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "New",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Actions",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "EN-US",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Floater Holiday",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [
+                {
+                    "form_id": null,
+                    "action": null,
+                    "method": "post",
+                    "fields": [
+                        {
+                            "name": "leave_type",
+                            "field_type": "select",
+                            "label": "Leave Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "from_date",
+                            "field_type": "date",
+                            "label": "From Date",
+                            "required": true,
+                            "placeholder": "Enter From Date",
+                            "options": []
+                        },
+                        {
+                            "name": "from_day_type",
+                            "field_type": "select",
+                            "label": "From Day Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "to_date",
+                            "field_type": "date",
+                            "label": "To Date",
+                            "required": true,
+                            "placeholder": "Enter To Date",
+                            "options": []
+                        },
+                        {
+                            "name": "to_day_type",
+                            "field_type": "select",
+                            "label": "To Day Type",
+                            "required": true,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "attachment",
+                            "field_type": "file",
+                            "label": "Attachment",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "leave_reason",
+                            "field_type": "textarea",
+                            "label": "Leave Reason",
+                            "required": false,
+                            "placeholder": "Enter Leave Reason",
+                            "options": []
+                        }
+                    ],
+                    "submit_label": "Apply New Leave"
+                }
+            ],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — New",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\0e0d025a20d214b2.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:32:50.725556"
+        },
+        {
+            "id": "585a2f78f484030afc78e776",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "History",
+            "compound_name": "LeavesHome&History",
+            "page_type": "other",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Filter",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "New",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "History",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Actions",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "EN-US",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Floater Holiday",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — History",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\75a2324943681c11.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:30:11.534051"
+        },
+        {
+            "id": "2010460f5976d3905d7d3887",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "url": "https://qa.redfishapp.com/#/leave",
+            "url_pattern": "https://qa.redfishapp.com/#/leave",
+            "title": "",
+            "state_label": "FilterPanel",
+            "compound_name": "LeavesHome&FilterPanel",
+            "page_type": "other",
+            "auth_required": false,
+            "permissions_required": [],
+            "elements": {
+                "links": [
+                    {
+                        "selector": "",
+                        "text": "Homepage",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Organization",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Leave",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "WFH",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Timesheet",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Attendance",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Helpdesk",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "TMsystem",
+                        "href": "",
+                        "element_type": "link",
+                        "in_nav": true,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "buttons": [
+                    {
+                        "selector": "",
+                        "text": "Clear",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Apply",
+                        "href": "",
+                        "element_type": "button",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "tabs": [
+                    {
+                        "selector": "",
+                        "text": "My Leave",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Requests",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "History",
+                        "href": "",
+                        "element_type": "tab",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ],
+                "dropdowns": [
+                    {
+                        "selector": "",
+                        "text": "Leave Type",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    },
+                    {
+                        "selector": "",
+                        "text": "Status",
+                        "href": "",
+                        "element_type": "dropdown",
+                        "in_nav": false,
+                        "in_header": false,
+                        "aria_label": null
+                    }
+                ]
+            },
+            "forms": [
+                {
+                    "form_id": null,
+                    "action": null,
+                    "method": "post",
+                    "fields": [
+                        {
+                            "name": "leave_type",
+                            "field_type": "select",
+                            "label": "Leave Type",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "from_date",
+                            "field_type": "date",
+                            "label": "From Date",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "to_date",
+                            "field_type": "date",
+                            "label": "To Date",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        },
+                        {
+                            "name": "status",
+                            "field_type": "select",
+                            "label": "Status",
+                            "required": false,
+                            "placeholder": "",
+                            "options": []
+                        }
+                    ],
+                    "submit_label": "Filter"
+                }
+            ],
+            "filters": [],
+            "tables": [],
+            "breadcrumb": [],
+            "description": "LeavesHome — FilterPanel",
+            "feature_summary": "",
+            "screenshot_path": "screenshots\\378ec083-0381-4880-a8f6-f1e00fce3b2b\\a2df591e068b8b29.png",
+            "crawl_source": "dfs",
+            "node_type": "state",
+            "verified": false,
+            "last_verified_at": null,
+            "created_at": "2026-06-15T05:31:25.701128"
+        }
+    ],
+    "edges": [
+        {
+            "id": "1b3f006f39e53f57d59028e3",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "acdecd94a642c220891b1c4d",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "My Leave",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "My Leave",
+            "narration_hint": "Page load or click the My Leave tab",
+            "event_name": "My Leave",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:29:10.879707"
+        },
+        {
+            "id": "ea7d359e6845395bcb49938c",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "target_node_id": "585a2f78f484030afc78e776",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "History",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "History",
+            "narration_hint": "Click the 'History' tab",
+            "event_name": "History",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:30:12.333748"
+        },
+        {
+            "id": "e3f410937dd44a49fa4c5e52",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "20acd9d88d1a455d7030cc2a",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:31:10.857221"
+        },
+        {
+            "id": "248e33ff25bd3a5ef7c4cc3a",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "20acd9d88d1a455d7030cc2a",
+            "target_node_id": "585a2f78f484030afc78e776",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "History",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "History",
+            "narration_hint": "Click the History tab",
+            "event_name": "History",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:31:10.861145"
+        },
+        {
+            "id": "50c9f640d2b71cf8477105fd",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "585a2f78f484030afc78e776",
+            "target_node_id": "cc4bbc46ef233d8a9939177f",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "New",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "New",
+            "narration_hint": "Click the New button",
+            "event_name": "New",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:32:51.520461"
+        },
+        {
+            "id": "83269fa2f4293c077816441b",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "14e66606b07418b5b485e3d9",
+            "target_node_id": "20acd9d88d1a455d7030cc2a",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Filter",
+            "narration_hint": "Click the Filter icon button",
+            "event_name": "Filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:33:52.373456"
+        },
+        {
+            "id": "578a67aa8ac6d465535c6ef2",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "cc4bbc46ef233d8a9939177f",
+            "target_node_id": "20acd9d88d1a455d7030cc2a",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Filter",
+            "narration_hint": "Click the Filter button",
+            "event_name": "Filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:32:56.382552"
+        },
+        {
+            "id": "79a7a2a8bed746e58218046b",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "acdecd94a642c220891b1c4d",
+            "target_node_id": "585a2f78f484030afc78e776",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "History",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "History",
+            "narration_hint": "Click the History tab",
+            "event_name": "History",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:30.892093"
+        },
+        {
+            "id": "dfd26e77092afd22965036d1",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "3ee1d921eb7e330ffa5f4d22",
+            "target_node_id": "9f0057e953c1e280b1982f33",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "save / submit",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "save / submit",
+            "narration_hint": "Save and return to My Leave Detail",
+            "event_name": "save / submit",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.430159"
+        },
+        {
+            "id": "ad684f9f323028d8d0b21568",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "2010460f5976d3905d7d3887",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:31:31.103175"
+        },
+        {
+            "id": "08f903d94dc9fe8fe17a6a42",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "3ee1d921eb7e330ffa5f4d22",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:35:00.732458"
+        },
+        {
+            "id": "486f8d6a86d374474f60c55f",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "2010460f5976d3905d7d3887",
+            "target_node_id": "585a2f78f484030afc78e776",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "History",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "History",
+            "narration_hint": "Click the History tab",
+            "event_name": "History",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:31:31.105949"
+        },
+        {
+            "id": "85baf82843ebbf3d891c4d5d",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "14e66606b07418b5b485e3d9",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:29:39.064208"
+        },
+        {
+            "id": "b6f5b31fc9ea91f3a9654531",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "My Leave",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "My Leave",
+            "narration_hint": "Click the 'My Leave' tab",
+            "event_name": "My Leave",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:29:52.820528"
+        },
+        {
+            "id": "1f38ea8c7c760a2a29228beb",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "cc4bbc46ef233d8a9939177f",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:32:56.379413"
+        },
+        {
+            "id": "38ec6c49bf3e48916b3be058",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "acdecd94a642c220891b1c4d",
+            "target_node_id": "2010460f5976d3905d7d3887",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Filter",
+            "narration_hint": "Click the Filter icon button",
+            "event_name": "Filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.396763"
+        },
+        {
+            "id": "7df0552d9532ff60cf99f2dd",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "2010460f5976d3905d7d3887",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "apply",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "apply",
+            "narration_hint": "Apply to return to My Leave",
+            "event_name": "apply",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.421149"
+        },
+        {
+            "id": "2598de2713f0c053f1125d7c",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "2010460f5976d3905d7d3887",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "clear / close",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "clear / close",
+            "narration_hint": "Clear and return to My Leave",
+            "event_name": "clear / close",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.438162"
+        },
+        {
+            "id": "a659a59bcc1bc5986d0f7db8",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "9f0057e953c1e280b1982f33",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "back",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "back",
+            "narration_hint": "Click 'back' to return to My Leave",
+            "event_name": "back",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.427136"
+        },
+        {
+            "id": "6eb90e8d70cdfd9e6a0d54b6",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "585a2f78f484030afc78e776",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:30:17.741270"
+        },
+        {
+            "id": "6c92082df883475f54e860be",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "585a2f78f484030afc78e776",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "My Leave",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "My Leave",
+            "narration_hint": "Click the My Leave tab",
+            "event_name": "My Leave",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:30:43.872760"
+        },
+        {
+            "id": "88f431c2592338d05a1474ff",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "585a2f78f484030afc78e776",
+            "target_node_id": "20acd9d88d1a455d7030cc2a",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Filter",
+            "narration_hint": "Click the Filter button",
+            "event_name": "Filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:31:05.531226"
+        },
+        {
+            "id": "bc92fa735fe394510aa1306e",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "20acd9d88d1a455d7030cc2a",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "My Leave",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "My Leave",
+            "narration_hint": "Click the My Leave tab",
+            "event_name": "My Leave",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:31:10.853868"
+        },
+        {
+            "id": "7e38c1087a21adca38e02390",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "20acd9d88d1a455d7030cc2a",
+            "target_node_id": "2010460f5976d3905d7d3887",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "filter",
+            "narration_hint": "Click the filter icon on the top right",
+            "event_name": "filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:31:26.456735"
+        },
+        {
+            "id": "a23021378211661067de2946",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "cc4bbc46ef233d8a9939177f",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "MyLeave",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "MyLeave",
+            "narration_hint": "Load the Leave page",
+            "event_name": "MyLeave",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:32:56.375830"
+        },
+        {
+            "id": "59e70f4290f4ab82f9b503ca",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "target_node_id": "20acd9d88d1a455d7030cc2a",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Filter",
+            "narration_hint": "Click the 'Filter' icon button",
+            "event_name": "Filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:33:13.723905"
+        },
+        {
+            "id": "ac27520be1405875e4a00027",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "target_node_id": "cc4bbc46ef233d8a9939177f",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "+ New",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "+ New",
+            "narration_hint": "Click the '+ New' button",
+            "event_name": "+ New",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:33:29.240913"
+        },
+        {
+            "id": "ecbf4523854b4519c499e572",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "14e66606b07418b5b485e3d9",
+            "target_node_id": "cc4bbc46ef233d8a9939177f",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "History",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "History",
+            "narration_hint": "Click the History tab",
+            "event_name": "History",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:33:40.278049"
+        },
+        {
+            "id": "fb6c17410c561cc6791e7940",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "14e66606b07418b5b485e3d9",
+            "target_node_id": "cc4bbc46ef233d8a9939177f",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "NewLeaveForm",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "NewLeaveForm",
+            "narration_hint": "Click the New button",
+            "event_name": "NewLeaveForm",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:34:06.216298"
+        },
+        {
+            "id": "70c0d189394cdde6abbcfcb0",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "14e66606b07418b5b485e3d9",
+            "target_node_id": "9f0057e953c1e280b1982f33",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "first row",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "first row",
+            "narration_hint": "Click 'first row' to open My Leave Detail",
+            "event_name": "first row",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:34:23.086656"
+        },
+        {
+            "id": "631c7a326dba55caa76cf6b0",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "9f0057e953c1e280b1982f33",
+            "target_node_id": "14e66606b07418b5b485e3d9",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "MyLeave",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "MyLeave",
+            "narration_hint": "Load the Leave page and view the My Leave tab.",
+            "event_name": "MyLeave",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:34:28.447266"
+        },
+        {
+            "id": "c446b1ccf1246f57c9fe98ac",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "9f0057e953c1e280b1982f33",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab next to My Leave.",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:34:28.450264"
+        },
+        {
+            "id": "168f15e80a91e56036f4c868",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "9f0057e953c1e280b1982f33",
+            "target_node_id": "2010460f5976d3905d7d3887",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "filter",
+            "narration_hint": "Click the filter icon on the top right of the page.",
+            "event_name": "filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:34:28.453273"
+        },
+        {
+            "id": "0e31eb754164eba9d9194a01",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "14e66606b07418b5b485e3d9",
+            "target_node_id": "3ee1d921eb7e330ffa5f4d22",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "edit",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "edit",
+            "narration_hint": "Click the edit icon on a leave request detail",
+            "event_name": "edit",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:34:56.001719"
+        },
+        {
+            "id": "ac88f8e5062eadaa651f2da6",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "3ee1d921eb7e330ffa5f4d22",
+            "target_node_id": "2010460f5976d3905d7d3887",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "filter",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "filter",
+            "narration_hint": "Click the filter icon on the right side",
+            "event_name": "filter",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:35:00.735460"
+        },
+        {
+            "id": "1030e6b20efa1998ddb664e3",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "acdecd94a642c220891b1c4d",
+            "target_node_id": "3ee1d921eb7e330ffa5f4d22",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "Requests",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "Requests",
+            "narration_hint": "Click the Requests tab",
+            "event_name": "Requests",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:19.216973"
+        },
+        {
+            "id": "5dc24ead6ff96ec9eaebf05f",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "cc4bbc46ef233d8a9939177f",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "cancel",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "cancel",
+            "narration_hint": "Click 'cancel' to return to Requests",
+            "event_name": "cancel",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.407001"
+        },
+        {
+            "id": "469912307896daee93b6fa9e",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "2010460f5976d3905d7d3887",
+            "target_node_id": "585a2f78f484030afc78e776",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "clear / close",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "clear / close",
+            "narration_hint": "Clear and return to History",
+            "event_name": "clear / close",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.410964"
+        },
+        {
+            "id": "e309c0911a02397a01a51462",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "cc4bbc46ef233d8a9939177f",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "save / submit",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "save / submit",
+            "narration_hint": "Save and return to Requests",
+            "event_name": "save / submit",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.414967"
+        },
+        {
+            "id": "a765bd25763351d806ec5dd5",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "20acd9d88d1a455d7030cc2a",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "apply",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "apply",
+            "narration_hint": "Apply to return to Requests",
+            "event_name": "apply",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.416963"
+        },
+        {
+            "id": "9a4f55a904ddf7b76eada223",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "3ee1d921eb7e330ffa5f4d22",
+            "target_node_id": "9f0057e953c1e280b1982f33",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "cancel",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "cancel",
+            "narration_hint": "Click 'cancel' to return to My Leave Detail",
+            "event_name": "cancel",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.424257"
+        },
+        {
+            "id": "d6084776597381cc816f0314",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "2010460f5976d3905d7d3887",
+            "target_node_id": "585a2f78f484030afc78e776",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "apply",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "apply",
+            "narration_hint": "Apply to return to History",
+            "event_name": "apply",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.432167"
+        },
+        {
+            "id": "165bb457314dc67581dee4d4",
+            "graph_id": "378ec083-0381-4880-a8f6-f1e00fce3b2b",
+            "source_node_id": "20acd9d88d1a455d7030cc2a",
+            "target_node_id": "a57ad06d1c8c540a6a7c53c7",
+            "action": "click",
+            "action_detail": {
+                "selector": "",
+                "text": "clear / close",
+                "href": "",
+                "key": null,
+                "direction": null
+            },
+            "trigger_label": "clear / close",
+            "narration_hint": "Clear and return to Requests",
+            "event_name": "clear / close",
+            "guard": "",
+            "constraints": [],
+            "requires_form_fill": false,
+            "form_defaults": {},
+            "verified": false,
+            "verification_confidence": 0,
+            "fallback_strategy": "vision_search",
+            "created_at": "2026-06-15T05:36:42.436159"
+        }
+    ]
+}
