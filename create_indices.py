@@ -30,7 +30,7 @@ QUERIES = [
     """,
 
     # --------------------------------------------------
-    # Vector index
+    # Vector index (State)
     # --------------------------------------------------
 
     """
@@ -48,6 +48,46 @@ QUERIES = [
 
             `vector.similarity_function`:
                 'cosine'
+        }
+    }
+    """,
+
+    # --------------------------------------------------
+    # Vector index (WorkflowSummary)
+    # --------------------------------------------------
+
+    """
+    CREATE VECTOR INDEX workflow_embeddings
+    IF NOT EXISTS
+
+    FOR (w:WorkflowSummary)
+
+    ON w.embedding
+
+    OPTIONS {
+        indexConfig: {
+            `vector.dimensions`: 1536,
+            `vector.similarity_function`: 'cosine'
+        }
+    }
+    """,
+
+    # --------------------------------------------------
+    # Vector index (GraphSummary)
+    # --------------------------------------------------
+
+    """
+    CREATE VECTOR INDEX graph_summary_embeddings
+    IF NOT EXISTS
+
+    FOR (g:GraphSummary)
+
+    ON g.embedding
+
+    OPTIONS {
+        indexConfig: {
+            `vector.dimensions`: 1536,
+            `vector.similarity_function`: 'cosine'
         }
     }
     """,

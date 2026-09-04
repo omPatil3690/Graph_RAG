@@ -217,6 +217,70 @@ def embed_states():
     )
 
 
+def embed_workflows():
+
+    with driver.session() as session:
+
+        result = session.run(
+            """
+            MATCH (w:WorkflowSummary)
+            RETURN w.id as id, w.summary as summary
+            """
+        )
+        
+        workflows = list(result)
+        print(f"Found {len(workflows)} workflows to embed")
+
+        for w in workflows:
+            if not w["summary"]:
+                continue
+                
+            embedding = create_embedding(w["summary"])
+
+            session.run(
+                """
+                MATCH (w:WorkflowSummary {id:$id})
+                SET w.embedding = $embedding
+                """,
+                id=w["id"],
+                embedding=embedding
+            )
+            print(f"Embedded Workflow: {w['id']}")
+
+
+def embed_graph_summaries():
+
+    with driver.session() as session:
+
+        result = session.run(
+            """
+            MATCH (g:GraphSummary)
+            RETURN g.id as id, g.summary as summary
+            """
+        )
+        
+        summaries = list(result)
+        print(f"Found {len(summaries)} graph summaries to embed")
+
+        for g in summaries:
+            if not g["summary"]:
+                continue
+                
+            embedding = create_embedding(g["summary"])
+
+            session.run(
+                """
+                MATCH (g:GraphSummary {id:$id})
+                SET g.embedding = $embedding
+                """,
+                id=g["id"],
+                embedding=embedding
+            )
+            print(f"Embedded Graph Summary: {g['id']}")
+
+
 if __name__ == "__main__":
 
     embed_states()
+    embed_workflows()
+    embed_graph_summaries()
